@@ -1,0 +1,7 @@
+delete from Engagement_AF_SectionDetailsConfig
+delete from Engagement_AF_SectionAllocation
+delete from Engagement_AF_SectionConfig
+delete from Master_AF_BasePackSectionDetailsConfig
+delete from Master_AF_BasePackSectionConfig
+
+
